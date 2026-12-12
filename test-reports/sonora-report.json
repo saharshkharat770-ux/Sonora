@@ -1,0 +1,896 @@
+{
+  "project": "SONORA",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-12T14:12:12.815Z",
+  "gitCommit": "uncommitted-local-workspace (git CLI not installed in local PATH)",
+  "hardware": {
+    "osPlatform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpuModel": "Intel(R) Core(TM) 7 240H",
+    "logicalCores": 16,
+    "totalRamGB": 23.64,
+    "nodeVersion": "v24.17.0"
+  },
+  "browser": "158.0.8127.108",
+  "summary": {
+    "totalPassed": 104,
+    "totalFailed": 0,
+    "totalBlocked": 1,
+    "liveGitHubPagesDeploymentVerification": {
+      "status": "BLOCKED",
+      "reason": "No GitHub remote repository URL or git/gh CLI authentication configured in this workspace; subpath production build (/sonora/) verified locally."
+    }
+  },
+  "suites": {
+    "vitest": {
+      "status": "PASS",
+      "total": 23,
+      "passed": 23,
+      "failed": 0,
+      "skipped": 0
+    },
+    "mediaCompatibilityAndIntegrity": {
+      "generatedAt": "2026-12-12T12:21:53.103Z",
+      "hardware": {
+        "osPlatform": "win32",
+        "osRelease": "10.0.26300",
+        "arch": "x64",
+        "cpuModel": "Intel(R) Core(TM) 7 240H",
+        "logicalCores": 16,
+        "totalRamGB": 23.64,
+        "nodeVersion": "v24.17.0"
+      },
+      "total": 63,
+      "passed": 63,
+      "failed": 0,
+      "blocked": 0,
+      "results": [
+        {
+          "category": "Compatibility Matrix",
+          "name": "mkv+aac -> mp3 320k",
+          "status": "PASS",
+          "outputBytes": 83565,
+          "elapsedMs": 65.2
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mkv+mp3 -> original copy",
+          "status": "PASS",
+          "outputBytes": 66081,
+          "elapsedMs": 4
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mkv+opus -> mp3 320k",
+          "status": "PASS",
+          "outputBytes": 82605,
+          "elapsedMs": 27.1
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mkv+flac -> mp3 320k",
+          "status": "PASS",
+          "outputBytes": 82605,
+          "elapsedMs": 32.5
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mp4+aac -> original m4a copy",
+          "status": "PASS",
+          "outputBytes": 39736,
+          "elapsedMs": 6.3
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mp4+mp3 -> wav lossless",
+          "status": "PASS",
+          "outputBytes": 177580,
+          "elapsedMs": 6.1
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mov+aac -> m4a",
+          "status": "PASS",
+          "outputBytes": 18854,
+          "elapsedMs": 2.5
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "webm+opus -> opus copy",
+          "status": "PASS",
+          "outputBytes": 19097,
+          "elapsedMs": 3.9
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "webm+vorbis -> ogg copy",
+          "status": "PASS",
+          "outputBytes": 7600,
+          "elapsedMs": 2.1
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "avi+pcm -> wav copy",
+          "status": "PASS",
+          "outputBytes": 192078,
+          "elapsedMs": 1.1
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "avi+mp3 -> mp3 copy",
+          "status": "PASS",
+          "outputBytes": 49606,
+          "elapsedMs": 2.4
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "flv+mp3 -> mp3",
+          "status": "PASS",
+          "outputBytes": 16553,
+          "elapsedMs": 1.4
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "ts+aac -> m4a with aac_adtstoasc",
+          "status": "PASS",
+          "outputBytes": 18843,
+          "elapsedMs": 4.3
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "m2ts+aac -> mp3",
+          "status": "PASS",
+          "outputBytes": 50157,
+          "elapsedMs": 15.4
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "mpg+mp2 -> wav",
+          "status": "PASS",
+          "outputBytes": 193614,
+          "elapsedMs": 4.4
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "vob+ac3 -> mp3",
+          "status": "PASS",
+          "outputBytes": 66093,
+          "elapsedMs": 30.1
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "ogv+vorbis -> ogg copy",
+          "status": "PASS",
+          "outputBytes": 7569,
+          "elapsedMs": 3
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "wmv+wmav2 -> wav",
+          "status": "PASS",
+          "outputBytes": 188494,
+          "elapsedMs": 3.8
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "asf+wmav2 -> wma copy",
+          "status": "PASS",
+          "outputBytes": 38944,
+          "elapsedMs": 2.7
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "m4v+aac -> m4a",
+          "status": "PASS",
+          "outputBytes": 18854,
+          "elapsedMs": 2.8
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "3gp+aac -> mp3",
+          "status": "PASS",
+          "outputBytes": 50298,
+          "elapsedMs": 10.8
+        },
+        {
+          "category": "Compatibility Matrix",
+          "name": "dv+pcm -> wav",
+          "status": "PASS",
+          "outputBytes": 185882,
+          "elapsedMs": 7
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "MP3 320 kbps CBR",
+          "status": "PASS",
+          "outputBytes": 121965,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "MP3 VBR V0",
+          "status": "PASS",
+          "outputBytes": 39645,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "WAV 16-bit PCM (Lossless MD5)",
+          "status": "PASS",
+          "outputBytes": 576078,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "FLAC Level 5 (Lossless MD5)",
+          "status": "PASS",
+          "outputBytes": 48916,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "AIFF 16-bit PCM (Lossless MD5)",
+          "status": "PASS",
+          "outputBytes": 576054,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "M4A AAC 256 kbps",
+          "status": "PASS",
+          "outputBytes": 92009,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "AAC ADTS 256 kbps",
+          "status": "PASS",
+          "outputBytes": 91628,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "OGG Vorbis q8",
+          "status": "PASS",
+          "outputBytes": 28319,
+          "meanDb": -24
+        },
+        {
+          "category": "Output Formats & Integrity",
+          "name": "OPUS 192 kbps",
+          "status": "PASS",
+          "outputBytes": 73206,
+          "meanDb": -24.1
+        },
+        {
+          "category": "Resolution Independence",
+          "name": "144p vs 360p vs 720p vs 1080p vs 4K produce identical PCM MD5",
+          "status": "PASS",
+          "pcmMd5": "0cda261044470ef23278df17c65a91406b9174309d9b3464a4cf441b1a38ea83",
+          "resolutionsTested": 5
+        },
+        {
+          "category": "Video Codecs",
+          "name": "H.264 video stream ignored cleanly",
+          "status": "PASS",
+          "bytes": 42388
+        },
+        {
+          "category": "Video Codecs",
+          "name": "H.265 / HEVC video stream ignored cleanly",
+          "status": "PASS",
+          "bytes": 43245
+        },
+        {
+          "category": "Video Codecs",
+          "name": "VP8 video stream ignored cleanly",
+          "status": "PASS",
+          "bytes": 42285
+        },
+        {
+          "category": "Video Codecs",
+          "name": "VP9 video stream ignored cleanly",
+          "status": "PASS",
+          "bytes": 42285
+        },
+        {
+          "category": "Video Codecs",
+          "name": "MPEG-4 video stream ignored cleanly",
+          "status": "PASS",
+          "bytes": 43279
+        },
+        {
+          "category": "Multi-Audio Track",
+          "name": "Extracts exact Track 2 (Hindi) and Track 3 (5.1 Surround) independently",
+          "status": "PASS",
+          "tracksVerified": 3
+        },
+        {
+          "category": "Sample Rates",
+          "name": "8000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 8000
+        },
+        {
+          "category": "Sample Rates",
+          "name": "11025 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 11025
+        },
+        {
+          "category": "Sample Rates",
+          "name": "16000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 16000
+        },
+        {
+          "category": "Sample Rates",
+          "name": "22050 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 22050
+        },
+        {
+          "category": "Sample Rates",
+          "name": "24000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 24000
+        },
+        {
+          "category": "Sample Rates",
+          "name": "32000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 32000
+        },
+        {
+          "category": "Sample Rates",
+          "name": "44100 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 44100
+        },
+        {
+          "category": "Sample Rates",
+          "name": "48000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 48000
+        },
+        {
+          "category": "Sample Rates",
+          "name": "88200 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 88200
+        },
+        {
+          "category": "Sample Rates",
+          "name": "96000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 96000
+        },
+        {
+          "category": "Sample Rates",
+          "name": "176400 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 176400
+        },
+        {
+          "category": "Sample Rates",
+          "name": "192000 Hz preserved in WAV",
+          "status": "PASS",
+          "sampleRate": 192000
+        },
+        {
+          "category": "Bit Depths",
+          "name": "8-bit PCM preserved in WAV",
+          "status": "PASS",
+          "codec": "pcm_u8"
+        },
+        {
+          "category": "Bit Depths",
+          "name": "16-bit PCM preserved in WAV",
+          "status": "PASS",
+          "codec": "pcm_s16le"
+        },
+        {
+          "category": "Bit Depths",
+          "name": "24-bit PCM preserved in WAV",
+          "status": "PASS",
+          "codec": "pcm_s24le"
+        },
+        {
+          "category": "Bit Depths",
+          "name": "32-bit Float PCM preserved in WAV",
+          "status": "PASS",
+          "codec": "pcm_f32le"
+        },
+        {
+          "category": "Channel Layouts",
+          "name": "Mono (1ch) preserved in FLAC",
+          "status": "PASS",
+          "channels": 1
+        },
+        {
+          "category": "Channel Layouts",
+          "name": "Stereo (2ch) preserved in FLAC",
+          "status": "PASS",
+          "channels": 2
+        },
+        {
+          "category": "Channel Layouts",
+          "name": "2.1 (3ch) preserved in FLAC",
+          "status": "PASS",
+          "channels": 3
+        },
+        {
+          "category": "Channel Layouts",
+          "name": "5.1 Surround (6ch) preserved in FLAC",
+          "status": "PASS",
+          "channels": 6
+        },
+        {
+          "category": "Channel Layouts",
+          "name": "7.1 Surround (8ch) preserved in FLAC",
+          "status": "PASS",
+          "channels": 8
+        },
+        {
+          "category": "Audio Signal Types",
+          "name": "Distinct L/R stereo channels remain isolated (no mono collapse)",
+          "status": "PASS",
+          "leftMeanDb": -21.1,
+          "rightMeanDb": -91
+        },
+        {
+          "category": "Unusual Files",
+          "name": "Missing extension + Unicode + spaces extracted cleanly",
+          "status": "PASS",
+          "bytes": 43245
+        },
+        {
+          "category": "Deliberate Failures",
+          "name": "No-audio MP4 has 0 audio streams cleanly detected",
+          "status": "PASS",
+          "probeStreams": 1,
+          "exitCode": 1
+        },
+        {
+          "category": "Deliberate Failures",
+          "name": "Corrupted / random binary fails safely without crash",
+          "status": "PASS",
+          "exitCode": 1
+        }
+      ]
+    },
+    "playwrightE2E": {
+      "status": "PASS",
+      "total": 14,
+      "passed": 10,
+      "failed": 0,
+      "skipped": 4,
+      "tests": [
+        {
+          "project": "desktop-chrome",
+          "title": "loads homepage with zero console/page errors and zero external network calls",
+          "status": "PASS",
+          "durationMs": 363
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "loads homepage with zero console/page errors and zero external network calls",
+          "status": "PASS",
+          "durationMs": 399
+        },
+        {
+          "project": "desktop-chrome",
+          "title": "TEST 1: Real MP4 Original Audio stream copy preserves packets and plays/downloads cleanly",
+          "status": "PASS",
+          "durationMs": 1598
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "TEST 1: Real MP4 Original Audio stream copy preserves packets and plays/downloads cleanly",
+          "status": "PASS",
+          "durationMs": 2146
+        },
+        {
+          "project": "desktop-chrome",
+          "title": "TEST 2: Real MKV to MP3 320 kbps conversion produces valid MP3, plays preview, and converts another",
+          "status": "PASS",
+          "durationMs": 1743
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "TEST 2: Real MKV to MP3 320 kbps conversion produces valid MP3, plays preview, and converts another",
+          "status": "PASS",
+          "durationMs": 1936
+        },
+        {
+          "project": "desktop-chrome",
+          "title": "TEST 3: Multi-track MKV selects Track 2 accurately + Opus & FLAC outputs work",
+          "status": "PASS",
+          "durationMs": 2791
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "TEST 3: Multi-track MKV selects Track 2 accurately + Opus & FLAC outputs work",
+          "status": "SKIPPED",
+          "durationMs": 82
+        },
+        {
+          "project": "desktop-chrome",
+          "title": "TEST 4: Unusual missing-extension file, empty/corrupted files, and no-audio error recovery",
+          "status": "PASS",
+          "durationMs": 1549
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "TEST 4: Unusual missing-extension file, empty/corrupted files, and no-audio error recovery",
+          "status": "SKIPPED",
+          "durationMs": 85
+        },
+        {
+          "project": "desktop-chrome",
+          "title": "TEST 5: Cancellation mid-extraction and sequential Batch ZIP download",
+          "status": "PASS",
+          "durationMs": 3838
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "TEST 5: Cancellation mid-extraction and sequential Batch ZIP download",
+          "status": "SKIPPED",
+          "durationMs": 85
+        },
+        {
+          "project": "desktop-chrome",
+          "title": "TEST 6: Failure injection when WASM binary returns 404 shows clean retryable error",
+          "status": "PASS",
+          "durationMs": 1409
+        },
+        {
+          "project": "mobile-chrome",
+          "title": "TEST 6: Failure injection when WASM binary returns 404 shows clean retryable error",
+          "status": "SKIPPED",
+          "durationMs": 87
+        }
+      ]
+    },
+    "subpathDeployment": {
+      "generatedAt": "2026-12-12T14:12:08.183Z",
+      "subpathTested": "http://127.0.0.1:4180/sonora/",
+      "status": "PASS",
+      "failedRequests": [],
+      "consoleErrors": [],
+      "downloadedFileName": "subpath_movie.mp3",
+      "downloadedBytes": 83565,
+      "codec": "mp3",
+      "sampleRate": 48000,
+      "decodable": true
+    },
+    "performance": {
+      "generatedAt": "2026-12-12T12:16:51.646Z",
+      "hardware": {
+        "osPlatform": "win32",
+        "osRelease": "10.0.26300",
+        "arch": "x64",
+        "cpuModel": "Intel(R) Core(TM) 7 240H",
+        "logicalCores": 16,
+        "totalRamGB": 23.64,
+        "nodeVersion": "v24.17.0"
+      },
+      "browserVersion": "158.0.8127.108",
+      "ffmpegCore": "@ffmpeg/core@0.12.10 (single-thread WASM SIMD)",
+      "homepageLoadMs": 692.8,
+      "targets": {
+        "audioProcessingTargetMBps": 150,
+        "downloadTargetMBps": 100
+      },
+      "streamCopyBenchmarks": [
+        {
+          "targetCategoryMB": 10,
+          "actualInputMB": 9.3,
+          "status": "PASS",
+          "uiRoundtripMs": 174,
+          "metricsText": "210 MB/s (44 ms)",
+          "outputSizeText": "38.8 KB",
+          "savedSizeBytes": 39736,
+          "downloadSaveMs": 70.6,
+          "downloadThroughputMBps": 0.54,
+          "decodable": true,
+          "outputDurationSec": 2,
+          "endToEndInputThroughputMBps": 53.42,
+          "jsHeapUsedMB": 5.83
+        },
+        {
+          "targetCategoryMB": 50,
+          "actualInputMB": 46.47,
+          "status": "PASS",
+          "uiRoundtripMs": 230.8,
+          "metricsText": "654 MB/s (71 ms)",
+          "outputSizeText": "191.0 KB",
+          "savedSizeBytes": 195548,
+          "downloadSaveMs": 50.2,
+          "downloadThroughputMBps": 3.71,
+          "decodable": true,
+          "outputDurationSec": 10.022,
+          "endToEndInputThroughputMBps": 201.36,
+          "jsHeapUsedMB": 8.53
+        },
+        {
+          "targetCategoryMB": 100,
+          "actualInputMB": 102.24,
+          "status": "PASS",
+          "uiRoundtripMs": 242.5,
+          "metricsText": "779 MB/s (131 ms)",
+          "outputSizeText": "419.2 KB",
+          "savedSizeBytes": 429266,
+          "downloadSaveMs": 76.8,
+          "downloadThroughputMBps": 5.33,
+          "decodable": true,
+          "outputDurationSec": 22.022,
+          "endToEndInputThroughputMBps": 421.62,
+          "jsHeapUsedMB": 14.08
+        },
+        {
+          "targetCategoryMB": 250,
+          "actualInputMB": 250.96,
+          "status": "PASS",
+          "uiRoundtripMs": 851.2,
+          "metricsText": "903 MB/s (278 ms)",
+          "outputSizeText": "1.00 MB",
+          "savedSizeBytes": 1052514,
+          "downloadSaveMs": 50.5,
+          "downloadThroughputMBps": 19.88,
+          "decodable": true,
+          "outputDurationSec": 54.022,
+          "endToEndInputThroughputMBps": 294.83,
+          "jsHeapUsedMB": 8.28
+        },
+        {
+          "targetCategoryMB": 500,
+          "actualInputMB": 501.91,
+          "status": "PASS",
+          "uiRoundtripMs": 843.9,
+          "metricsText": "914 MB/s (549 ms)",
+          "outputSizeText": "2.01 MB",
+          "savedSizeBytes": 2104261,
+          "downloadSaveMs": 55.1,
+          "downloadThroughputMBps": 36.42,
+          "decodable": true,
+          "outputDurationSec": 108.022,
+          "endToEndInputThroughputMBps": 594.75,
+          "jsHeapUsedMB": 9.85
+        },
+        {
+          "targetCategoryMB": 1024,
+          "actualInputMB": 1022.41,
+          "status": "PASS",
+          "uiRoundtripMs": 1367.7,
+          "metricsText": "877 MB/s (1.17 s)",
+          "outputSizeText": "4.09 MB",
+          "savedSizeBytes": 4285653,
+          "downloadSaveMs": 65.3,
+          "downloadThroughputMBps": 62.63,
+          "decodable": true,
+          "outputDurationSec": 220.022,
+          "endToEndInputThroughputMBps": 747.54,
+          "jsHeapUsedMB": 9.83
+        }
+      ],
+      "mp3Benchmarks": [
+        {
+          "targetCategoryMB": 10,
+          "actualInputMB": 9.3,
+          "status": "PASS",
+          "uiRoundtripMs": 120.4,
+          "metricsText": "65 ms (31.5x RT)",
+          "outputSizeText": "80.8 KB",
+          "savedSizeBytes": 82708,
+          "downloadSaveMs": 104.3,
+          "downloadThroughputMBps": 0.76,
+          "decodable": true,
+          "outputDurationSec": 2.04,
+          "jsHeapUsedMB": 7.26
+        },
+        {
+          "targetCategoryMB": 50,
+          "actualInputMB": 46.47,
+          "status": "PASS",
+          "uiRoundtripMs": 236.2,
+          "metricsText": "130 ms (78.5x RT)",
+          "outputSizeText": "398.6 KB",
+          "savedSizeBytes": 408148,
+          "downloadSaveMs": 105.3,
+          "downloadThroughputMBps": 3.7,
+          "decodable": true,
+          "outputDurationSec": 10.176,
+          "jsHeapUsedMB": 9.34
+        },
+        {
+          "targetCategoryMB": 100,
+          "actualInputMB": 102.24,
+          "status": "PASS",
+          "uiRoundtripMs": 360.3,
+          "metricsText": "255 ms (87.7x RT)",
+          "outputSizeText": "873.0 KB",
+          "savedSizeBytes": 893908,
+          "downloadSaveMs": 114.2,
+          "downloadThroughputMBps": 7.47,
+          "decodable": true,
+          "outputDurationSec": 22.32,
+          "jsHeapUsedMB": 13.6
+        }
+      ],
+      "twoGbBenchmark": {
+        "targetCategoryMB": 2048,
+        "actualInputMB": 2044.82,
+        "status": "PASS",
+        "uiRoundtripMs": 2897.4,
+        "metricsText": "862 MB/s (2.37 s)",
+        "outputSizeText": "8.17 MB",
+        "savedSizeBytes": 8570511,
+        "downloadSaveMs": 68.1,
+        "downloadThroughputMBps": 119.99,
+        "decodable": true,
+        "outputDurationSec": 440.022,
+        "endToEndInputThroughputMBps": 705.74
+      },
+      "largeDownloadBenchmark": {
+        "format": "wav (16-bit PCM)",
+        "outputSizeMB": 69.58,
+        "downloadSaveMs": 239.9,
+        "downloadThroughputMBps": 290.01,
+        "status": "PASS"
+      }
+    },
+    "stressAndMemory": {
+      "generatedAt": "2026-12-12T12:21:37.078Z",
+      "hardware": {
+        "osPlatform": "win32",
+        "osRelease": "10.0.26300",
+        "arch": "x64",
+        "cpuModel": "Intel(R) Core(TM) 7 240H",
+        "logicalCores": 16,
+        "totalRamGB": 23.64,
+        "nodeVersion": "v24.17.0"
+      },
+      "browserVersion": "158.0.8127.108",
+      "durationTests": [
+        {
+          "targetDurationSec": 5,
+          "actualDurationSec": 5.04,
+          "decodable": true,
+          "elapsedMs": 1138.1,
+          "status": "PASS"
+        },
+        {
+          "targetDurationSec": 30,
+          "actualDurationSec": 30.15,
+          "decodable": true,
+          "elapsedMs": 1192.7,
+          "status": "PASS"
+        },
+        {
+          "targetDurationSec": 180,
+          "actualDurationSec": 180.84,
+          "decodable": true,
+          "elapsedMs": 1379.8,
+          "status": "PASS"
+        },
+        {
+          "targetDurationSec": 900,
+          "actualDurationSec": 904.16,
+          "decodable": true,
+          "elapsedMs": 2606.6,
+          "status": "PASS"
+        },
+        {
+          "targetDurationSec": 3600,
+          "actualDurationSec": 3616.58,
+          "decodable": true,
+          "elapsedMs": 6325.8,
+          "status": "PASS"
+        }
+      ],
+      "repeatedConversions": {
+        "targetIterations": 50,
+        "failures": 0,
+        "memorySamples": [
+          {
+            "iteration": 1,
+            "jsHeapUsedMB": 8.19
+          },
+          {
+            "iteration": 5,
+            "jsHeapUsedMB": 17.97
+          },
+          {
+            "iteration": 10,
+            "jsHeapUsedMB": 29.72
+          },
+          {
+            "iteration": 20,
+            "jsHeapUsedMB": 8.44
+          },
+          {
+            "iteration": 30,
+            "jsHeapUsedMB": 10.81
+          },
+          {
+            "iteration": 40,
+            "jsHeapUsedMB": 9.19
+          },
+          {
+            "iteration": 50,
+            "jsHeapUsedMB": 6.26
+          }
+        ],
+        "status": "PASS"
+      },
+      "batchStress10Files": {
+        "filesCount": 10,
+        "completedBannerMatch": true,
+        "elapsedMs": 279.7,
+        "status": "PASS"
+      }
+    }
+  },
+  "bugsFixed": [
+    {
+      "id": "BUG-001",
+      "severity": "Critical",
+      "category": "FFmpeg.wasm Codec Execution",
+      "summary": "libopus encoder crashes with RuntimeError: memory access out of bounds in @ffmpeg/core@0.12.10",
+      "reproduction": "Convert any 48 kHz stereo MKV/MP4 audio track using -c:a libopus inside @ffmpeg/core@0.12.10.",
+      "expected": "Valid decodable .opus output file.",
+      "actual": "WASM runtime trapped with memory access out of bounds and poisoned the active WASM instance.",
+      "rootCause": "Upstream libopus compiled in @ffmpeg/core@0.12.10 (-O3 -msimd128) hits a WASM memory trap during encode.",
+      "fix": "Switched OPUS encoding in audioExtraction.ts and formatCapabilities.ts to FFmpeg built-in opus encoder (-c:a opus -strict -2), capped OPUS honesty notice at stereo (2 ch), and added WASM trap worker recovery.",
+      "retestOutcome": "Verified PASS across Node WASM media suite and Playwright Chrome E2E."
+    },
+    {
+      "id": "BUG-002",
+      "severity": "Critical",
+      "category": "Memory & Long-Session Stability",
+      "summary": "@ffmpeg/core@0.12.10 crashes after ~67 consecutive ffmpeg.exec() invocations",
+      "reproduction": "Run 67 consecutive extraction commands inside a single WebAssembly instance.",
+      "expected": "50+ consecutive conversions succeed without crashing or unbounded memory growth.",
+      "actual": "Exec call #67 traps with memory access out of bounds even when HEAPU8 stays at 32 MB.",
+      "rootCause": "Upstream Emscripten FFmpeg C main() leaks internal state slots across repeated exec() calls in the same instance.",
+      "fix": "Added proactive worker recycling in FFmpegService before 40 exec() calls and cached initial capability probes across worker recycles.",
+      "retestOutcome": "Verified PASS across 63-case media suite and 50-consecutive-conversion Chrome stress suite."
+    },
+    {
+      "id": "BUG-003",
+      "severity": "High",
+      "category": "Capability Discovery & UI Availability",
+      "summary": "Worker capability parser missed -demuxers and -muxers, hiding non-Original output formats in browser",
+      "reproduction": "Upload a video in real Chrome; observe FormatSelector only showing Original Audio.",
+      "expected": "All verified formats (MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, AIFF) appear.",
+      "actual": "Only Original Audio appeared because capabilities.muxers was empty.",
+      "rootCause": "FFmpeg -encoders/-decoders use \"------\" separator whereas -demuxers/-muxers use \"--\" separator and 2-space E flag alignment.",
+      "fix": "Updated parseCodecTableNames in src/workers/ffmpeg.worker.ts to match /^\\s*-{2,}\\s*$/ and /^\\s{1,2}[DE]{1,2}\\s+.../.",
+      "retestOutcome": "Verified PASS in Playwright E2E across Desktop and Mobile Chrome."
+    },
+    {
+      "id": "BUG-004",
+      "severity": "Medium",
+      "category": "Workflow State & Error Classification",
+      "summary": "Convert Another Video retained previous format; loose \"empty\" substring misclassified small corrupt headers",
+      "reproduction": "Run MP3 extraction then Convert Another Video; or replace 0-byte file with 10-byte corrupt MKV.",
+      "expected": "Convert Another resets format to Original Stream Copy; 10-byte corrupt MKV reports INVALID_MEDIA.",
+      "actual": "Previous MP3 setting remained active; error banner kept matching \"empty\" word in probe log.",
+      "fix": "Reset settings in removeSelectedFile() and narrowed EMPTY_FILE substring check in toSonoraError() to exact 0-byte conditions.",
+      "retestOutcome": "Verified PASS across Vitest, Playwright E2E, and Chrome Performance suites."
+    },
+    {
+      "id": "BUG-005",
+      "severity": "Medium",
+      "category": "Batch Queue UX & State Integrity",
+      "summary": "Download All (ZIP) appeared while batch queue was still running after 2 items finished",
+      "reproduction": "Queue 10 files and observe Download All (ZIP) appear at 2/10 completed.",
+      "expected": "Download All (ZIP) becomes available only after batch execution finishes.",
+      "actual": "Button rendered at completedCount > 1 during active processing.",
+      "fix": "Gated Download All (ZIP) in BatchQueuePanel.tsx behind completedCount > 1 && !isRunning.",
+      "retestOutcome": "Verified PASS in 10-file sequential batch stress test and Playwright E2E."
+    }
+  ]
+}

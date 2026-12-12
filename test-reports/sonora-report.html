@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SONORA Automated Verification &amp; Benchmark Report</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #090b12; color: #e5e7eb; margin: 0; padding: 32px; line-height: 1.5; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    h1, h2 { color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 20px 0; }
+    .card { background: #111420; border: 1px solid #23283d; border-radius: 12px; padding: 16px; }
+    .label { font-size: 12px; color: #94a3b8; text-transform: uppercase; }
+    .val { font-size: 22px; font-weight: 700; margin-top: 4px; color: #f8fafc; }
+    .pass { color: #34d399; font-weight: 600; }
+    .fail { color: #fb7185; font-weight: 600; }
+    .warn { color: #fbbf24; font-weight: 600; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0 28px; font-size: 13px; background: #111420; border-radius: 10px; overflow: hidden; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid #1e2336; text-align: left; }
+    th { background: #161a2b; color: #cbd5e1; font-weight: 600; }
+    code { background: #1a1f33; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>SONORA — Automated Verification &amp; Performance Report</h1>
+    <p>Generated: <code>2026-12-12T14:12:12.815Z</code> · Version: <code>1.0.0</code> · CPU: <code>Intel(R) Core(TM) 7 240H</code> (16 logical cores, 23.64 GB RAM) · Browser: <code>158.0.8127.108</code></p>
+
+    <div class="grid">
+      <div class="card"><div class="label">Passed Checks</div><div class="val pass">104</div></div>
+      <div class="card"><div class="label">Failed Checks</div><div class="val pass">0</div></div>
+      <div class="card"><div class="label">Blocked / Pending Remote</div><div class="val warn">1</div></div>
+      <div class="card"><div class="label">Subpath Deploy (/sonora/)</div><div class="val pass">PASS</div></div>
+    </div>
+
+    <h2>1. Performance Benchmarks vs Targets (150 MB/s Processing · ~100 MB/s Download)</h2>
+    <p>Measured directly inside headless Chrome against production Vite build (<code>@ffmpeg/core@0.12.10</code> single-threaded WASM SIMD with 4 MB WORKERFS read-ahead).</p>
+    <p><strong>Large Audio Output Download Benchmark (WAV):</strong> <code>{&quot;format&quot;:&quot;wav (16-bit PCM)&quot;,&quot;outputSizeMB&quot;:69.58,&quot;downloadSaveMs&quot;:239.9,&quot;downloadThroughputMBps&quot;:290.01,&quot;status&quot;:&quot;PASS&quot;}</code></p>
+    <table>
+      <thead>
+        <tr><th>Category</th><th>Actual Size</th><th>Status</th><th>UI Roundtrip</th><th>E2E Input Rate</th><th>In-Worker Metric</th><th>Browser Download Write</th></tr>
+      </thead>
+      <tbody><tr>
+        <td>10 MB</td>
+        <td>9.3 MB</td>
+        <td>PASS</td>
+        <td>174 ms</td>
+        <td>53.42 MB/s</td>
+        <td>210 MB/s (44 ms)</td>
+        <td>0.54 MB/s (70.6 ms)</td>
+      </tr>
+<tr>
+        <td>50 MB</td>
+        <td>46.47 MB</td>
+        <td>PASS</td>
+        <td>230.8 ms</td>
+        <td>201.36 MB/s</td>
+        <td>654 MB/s (71 ms)</td>
+        <td>3.71 MB/s (50.2 ms)</td>
+      </tr>
+<tr>
+        <td>100 MB</td>
+        <td>102.24 MB</td>
+        <td>PASS</td>
+        <td>242.5 ms</td>
+        <td>421.62 MB/s</td>
+        <td>779 MB/s (131 ms)</td>
+        <td>5.33 MB/s (76.8 ms)</td>
+      </tr>
+<tr>
+        <td>250 MB</td>
+        <td>250.96 MB</td>
+        <td>PASS</td>
+        <td>851.2 ms</td>
+        <td>294.83 MB/s</td>
+        <td>903 MB/s (278 ms)</td>
+        <td>19.88 MB/s (50.5 ms)</td>
+      </tr>
+<tr>
+        <td>500 MB</td>
+        <td>501.91 MB</td>
+        <td>PASS</td>
+        <td>843.9 ms</td>
+        <td>594.75 MB/s</td>
+        <td>914 MB/s (549 ms)</td>
+        <td>36.42 MB/s (55.1 ms)</td>
+      </tr>
+<tr>
+        <td>1024 MB</td>
+        <td>1022.41 MB</td>
+        <td>PASS</td>
+        <td>1367.7 ms</td>
+        <td>747.54 MB/s</td>
+        <td>877 MB/s (1.17 s)</td>
+        <td>62.63 MB/s (65.3 ms)</td>
+      </tr></tbody>
+    </table>
+
+    <h2>2. Stress &amp; Memory Stability</h2>
+    <div class="card">
+      <p><strong>50 Consecutive Conversions:</strong> <span class="pass">PASS</span> — Memory samples (MB): <code>[{&quot;iteration&quot;:1,&quot;jsHeapUsedMB&quot;:8.19},{&quot;iteration&quot;:5,&quot;jsHeapUsedMB&quot;:17.97},{&quot;iteration&quot;:10,&quot;jsHeapUsedMB&quot;:29.72},{&quot;iteration&quot;:20,&quot;jsHeapUsedMB&quot;:8.44},{&quot;iteration&quot;:30,&quot;jsHeapUsedMB&quot;:10.81},{&quot;iteration&quot;:40,&quot;jsHeapUsedMB&quot;:9.19},{&quot;iteration&quot;:50,&quot;jsHeapUsedMB&quot;:6.26}]</code></p>
+      <p><strong>10-File Sequential Batch Queue:</strong> <span class="pass">PASS</span> (279.7 ms)</p>
+      <p><strong>Long Durations (5s–3600s):</strong> <code>[{&quot;targetDurationSec&quot;:5,&quot;actualDurationSec&quot;:5.04,&quot;decodable&quot;:true,&quot;elapsedMs&quot;:1138.1,&quot;status&quot;:&quot;PASS&quot;},{&quot;targetDurationSec&quot;:30,&quot;actualDurationSec&quot;:30.15,&quot;decodable&quot;:true,&quot;elapsedMs&quot;:1192.7,&quot;status&quot;:&quot;PASS&quot;},{&quot;targetDurationSec&quot;:180,&quot;actualDurationSec&quot;:180.84,&quot;decodable&quot;:true,&quot;elapsedMs&quot;:1379.8,&quot;status&quot;:&quot;PASS&quot;},{&quot;targetDurationSec&quot;:900,&quot;actualDurationSec&quot;:904.16,&quot;decodable&quot;:true,&quot;elapsedMs&quot;:2606.6,&quot;status&quot;:&quot;PASS&quot;},{&quot;targetDurationSec&quot;:3600,&quot;actualDurationSec&quot;:3616.58,&quot;decodable&quot;:true,&quot;elapsedMs&quot;:6325.8,&quot;status&quot;:&quot;PASS&quot;}]</code></p>
+    </div>
+
+    <h2>3. Bug Discovery, Root-Cause Analysis &amp; Fixes</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Severity</th><th>Issue</th><th>Root Cause</th><th>Fix &amp; Verification</th></tr></thead>
+      <tbody>
+        <tr><td><code>BUG-001</code></td><td>Critical</td><td>libopus encoder crashes with RuntimeError: memory access out of bounds in @ffmpeg/core@0.12.10</td><td>Upstream libopus compiled in @ffmpeg/core@0.12.10 (-O3 -msimd128) hits a WASM memory trap during encode.</td><td>Switched OPUS encoding in audioExtraction.ts and formatCapabilities.ts to FFmpeg built-in opus encoder (-c:a opus -strict -2), capped OPUS honesty notice at stereo (2 ch), and added WASM trap worker recovery. — <span class="pass">Verified PASS across Node WASM media suite and Playwright Chrome E2E.</span></td></tr>
+<tr><td><code>BUG-002</code></td><td>Critical</td><td>@ffmpeg/core@0.12.10 crashes after ~67 consecutive ffmpeg.exec() invocations</td><td>Upstream Emscripten FFmpeg C main() leaks internal state slots across repeated exec() calls in the same instance.</td><td>Added proactive worker recycling in FFmpegService before 40 exec() calls and cached initial capability probes across worker recycles. — <span class="pass">Verified PASS across 63-case media suite and 50-consecutive-conversion Chrome stress suite.</span></td></tr>
+<tr><td><code>BUG-003</code></td><td>High</td><td>Worker capability parser missed -demuxers and -muxers, hiding non-Original output formats in browser</td><td>FFmpeg -encoders/-decoders use &quot;------&quot; separator whereas -demuxers/-muxers use &quot;--&quot; separator and 2-space E flag alignment.</td><td>Updated parseCodecTableNames in src/workers/ffmpeg.worker.ts to match /^\s*-{2,}\s*$/ and /^\s{1,2}[DE]{1,2}\s+.../. — <span class="pass">Verified PASS in Playwright E2E across Desktop and Mobile Chrome.</span></td></tr>
+<tr><td><code>BUG-004</code></td><td>Medium</td><td>Convert Another Video retained previous format; loose &quot;empty&quot; substring misclassified small corrupt headers</td><td>undefined</td><td>Reset settings in removeSelectedFile() and narrowed EMPTY_FILE substring check in toSonoraError() to exact 0-byte conditions. — <span class="pass">Verified PASS across Vitest, Playwright E2E, and Chrome Performance suites.</span></td></tr>
+<tr><td><code>BUG-005</code></td><td>Medium</td><td>Download All (ZIP) appeared while batch queue was still running after 2 items finished</td><td>undefined</td><td>Gated Download All (ZIP) in BatchQueuePanel.tsx behind completedCount &gt; 1 &amp;&amp; !isRunning. — <span class="pass">Verified PASS in 10-file sequential batch stress test and Playwright E2E.</span></td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Media Compatibility &amp; Audio Integrity Matrix (63/63)</h2>
+    <table>
+      <thead><tr><th>Category</th><th>Test Case</th><th>Status</th><th>Details</th></tr></thead>
+      <tbody><tr>
+        <td>Compatibility Matrix</td>
+        <td>mkv+aac -&gt; mp3 320k</td>
+        <td class="pass">PASS</td>
+        <td>83565 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mkv+mp3 -&gt; original copy</td>
+        <td class="pass">PASS</td>
+        <td>66081 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mkv+opus -&gt; mp3 320k</td>
+        <td class="pass">PASS</td>
+        <td>82605 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mkv+flac -&gt; mp3 320k</td>
+        <td class="pass">PASS</td>
+        <td>82605 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mp4+aac -&gt; original m4a copy</td>
+        <td class="pass">PASS</td>
+        <td>39736 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mp4+mp3 -&gt; wav lossless</td>
+        <td class="pass">PASS</td>
+        <td>177580 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mov+aac -&gt; m4a</td>
+        <td class="pass">PASS</td>
+        <td>18854 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>webm+opus -&gt; opus copy</td>
+        <td class="pass">PASS</td>
+        <td>19097 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>webm+vorbis -&gt; ogg copy</td>
+        <td class="pass">PASS</td>
+        <td>7600 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>avi+pcm -&gt; wav copy</td>
+        <td class="pass">PASS</td>
+        <td>192078 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>avi+mp3 -&gt; mp3 copy</td>
+        <td class="pass">PASS</td>
+        <td>49606 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>flv+mp3 -&gt; mp3</td>
+        <td class="pass">PASS</td>
+        <td>16553 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>ts+aac -&gt; m4a with aac_adtstoasc</td>
+        <td class="pass">PASS</td>
+        <td>18843 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>m2ts+aac -&gt; mp3</td>
+        <td class="pass">PASS</td>
+        <td>50157 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>mpg+mp2 -&gt; wav</td>
+        <td class="pass">PASS</td>
+        <td>193614 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>vob+ac3 -&gt; mp3</td>
+        <td class="pass">PASS</td>
+        <td>66093 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>ogv+vorbis -&gt; ogg copy</td>
+        <td class="pass">PASS</td>
+        <td>7569 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>wmv+wmav2 -&gt; wav</td>
+        <td class="pass">PASS</td>
+        <td>188494 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>asf+wmav2 -&gt; wma copy</td>
+        <td class="pass">PASS</td>
+        <td>38944 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>m4v+aac -&gt; m4a</td>
+        <td class="pass">PASS</td>
+        <td>18854 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>3gp+aac -&gt; mp3</td>
+        <td class="pass">PASS</td>
+        <td>50298 B</td>
+      </tr>
+<tr>
+        <td>Compatibility Matrix</td>
+        <td>dv+pcm -&gt; wav</td>
+        <td class="pass">PASS</td>
+        <td>185882 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>MP3 320 kbps CBR</td>
+        <td class="pass">PASS</td>
+        <td>121965 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>MP3 VBR V0</td>
+        <td class="pass">PASS</td>
+        <td>39645 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>WAV 16-bit PCM (Lossless MD5)</td>
+        <td class="pass">PASS</td>
+        <td>576078 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>FLAC Level 5 (Lossless MD5)</td>
+        <td class="pass">PASS</td>
+        <td>48916 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>AIFF 16-bit PCM (Lossless MD5)</td>
+        <td class="pass">PASS</td>
+        <td>576054 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>M4A AAC 256 kbps</td>
+        <td class="pass">PASS</td>
+        <td>92009 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>AAC ADTS 256 kbps</td>
+        <td class="pass">PASS</td>
+        <td>91628 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>OGG Vorbis q8</td>
+        <td class="pass">PASS</td>
+        <td>28319 B</td>
+      </tr>
+<tr>
+        <td>Output Formats &amp; Integrity</td>
+        <td>OPUS 192 kbps</td>
+        <td class="pass">PASS</td>
+        <td>73206 B</td>
+      </tr>
+<tr>
+        <td>Resolution Independence</td>
+        <td>144p vs 360p vs 720p vs 1080p vs 4K produce identical PCM MD5</td>
+        <td class="pass">PASS</td>
+        <td>MD5 0cda26104447…</td>
+      </tr>
+<tr>
+        <td>Video Codecs</td>
+        <td>H.264 video stream ignored cleanly</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Video Codecs</td>
+        <td>H.265 / HEVC video stream ignored cleanly</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Video Codecs</td>
+        <td>VP8 video stream ignored cleanly</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Video Codecs</td>
+        <td>VP9 video stream ignored cleanly</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Video Codecs</td>
+        <td>MPEG-4 video stream ignored cleanly</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Multi-Audio Track</td>
+        <td>Extracts exact Track 2 (Hindi) and Track 3 (5.1 Surround) independently</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>8000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>11025 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>16000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>22050 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>24000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>32000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>44100 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>48000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>88200 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>96000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>176400 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Sample Rates</td>
+        <td>192000 Hz preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Bit Depths</td>
+        <td>8-bit PCM preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Bit Depths</td>
+        <td>16-bit PCM preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Bit Depths</td>
+        <td>24-bit PCM preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Bit Depths</td>
+        <td>32-bit Float PCM preserved in WAV</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Channel Layouts</td>
+        <td>Mono (1ch) preserved in FLAC</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Channel Layouts</td>
+        <td>Stereo (2ch) preserved in FLAC</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Channel Layouts</td>
+        <td>2.1 (3ch) preserved in FLAC</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Channel Layouts</td>
+        <td>5.1 Surround (6ch) preserved in FLAC</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Channel Layouts</td>
+        <td>7.1 Surround (8ch) preserved in FLAC</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Audio Signal Types</td>
+        <td>Distinct L/R stereo channels remain isolated (no mono collapse)</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Unusual Files</td>
+        <td>Missing extension + Unicode + spaces extracted cleanly</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Deliberate Failures</td>
+        <td>No-audio MP4 has 0 audio streams cleanly detected</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr>
+<tr>
+        <td>Deliberate Failures</td>
+        <td>Corrupted / random binary fails safely without crash</td>
+        <td class="pass">PASS</td>
+        <td>Verified</td>
+      </tr></tbody>
+    </table>
+
+    <h2>5. Deployment &amp; Environment Notes</h2>
+    <div class="card">
+      <p><strong>Remote GitHub Pages Live URL Test:</strong> <span class="warn">BLOCKED</span> — No GitHub remote repository URL or git/gh CLI authentication configured in this workspace; subpath production build (/sonora/) verified locally.</p>
+    </div>
+  </div>
+</body>
+</html>

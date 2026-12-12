@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-12-12T12:21:37.078Z",
+  "hardware": {
+    "osPlatform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpuModel": "Intel(R) Core(TM) 7 240H",
+    "logicalCores": 16,
+    "totalRamGB": 23.64,
+    "nodeVersion": "v24.17.0"
+  },
+  "browserVersion": "158.0.8127.108",
+  "durationTests": [
+    {
+      "targetDurationSec": 5,
+      "actualDurationSec": 5.04,
+      "decodable": true,
+      "elapsedMs": 1138.1,
+      "status": "PASS"
+    },
+    {
+      "targetDurationSec": 30,
+      "actualDurationSec": 30.15,
+      "decodable": true,
+      "elapsedMs": 1192.7,
+      "status": "PASS"
+    },
+    {
+      "targetDurationSec": 180,
+      "actualDurationSec": 180.84,
+      "decodable": true,
+      "elapsedMs": 1379.8,
+      "status": "PASS"
+    },
+    {
+      "targetDurationSec": 900,
+      "actualDurationSec": 904.16,
+      "decodable": true,
+      "elapsedMs": 2606.6,
+      "status": "PASS"
+    },
+    {
+      "targetDurationSec": 3600,
+      "actualDurationSec": 3616.58,
+      "decodable": true,
+      "elapsedMs": 6325.8,
+      "status": "PASS"
+    }
+  ],
+  "repeatedConversions": {
+    "targetIterations": 50,
+    "failures": 0,
+    "memorySamples": [
+      {
+        "iteration": 1,
+        "jsHeapUsedMB": 8.19
+      },
+      {
+        "iteration": 5,
+        "jsHeapUsedMB": 17.97
+      },
+      {
+        "iteration": 10,
+        "jsHeapUsedMB": 29.72
+      },
+      {
+        "iteration": 20,
+        "jsHeapUsedMB": 8.44
+      },
+      {
+        "iteration": 30,
+        "jsHeapUsedMB": 10.81
+      },
+      {
+        "iteration": 40,
+        "jsHeapUsedMB": 9.19
+      },
+      {
+        "iteration": 50,
+        "jsHeapUsedMB": 6.26
+      }
+    ],
+    "status": "PASS"
+  },
+  "batchStress10Files": {
+    "filesCount": 10,
+    "completedBannerMatch": true,
+    "elapsedMs": 279.7,
+    "status": "PASS"
+  }
+}

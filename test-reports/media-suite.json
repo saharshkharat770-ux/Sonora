@@ -1,0 +1,430 @@
+{
+  "generatedAt": "2026-12-12T12:21:53.103Z",
+  "hardware": {
+    "osPlatform": "win32",
+    "osRelease": "10.0.26300",
+    "arch": "x64",
+    "cpuModel": "Intel(R) Core(TM) 7 240H",
+    "logicalCores": 16,
+    "totalRamGB": 23.64,
+    "nodeVersion": "v24.17.0"
+  },
+  "total": 63,
+  "passed": 63,
+  "failed": 0,
+  "blocked": 0,
+  "results": [
+    {
+      "category": "Compatibility Matrix",
+      "name": "mkv+aac -> mp3 320k",
+      "status": "PASS",
+      "outputBytes": 83565,
+      "elapsedMs": 65.2
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mkv+mp3 -> original copy",
+      "status": "PASS",
+      "outputBytes": 66081,
+      "elapsedMs": 4
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mkv+opus -> mp3 320k",
+      "status": "PASS",
+      "outputBytes": 82605,
+      "elapsedMs": 27.1
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mkv+flac -> mp3 320k",
+      "status": "PASS",
+      "outputBytes": 82605,
+      "elapsedMs": 32.5
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mp4+aac -> original m4a copy",
+      "status": "PASS",
+      "outputBytes": 39736,
+      "elapsedMs": 6.3
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mp4+mp3 -> wav lossless",
+      "status": "PASS",
+      "outputBytes": 177580,
+      "elapsedMs": 6.1
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mov+aac -> m4a",
+      "status": "PASS",
+      "outputBytes": 18854,
+      "elapsedMs": 2.5
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "webm+opus -> opus copy",
+      "status": "PASS",
+      "outputBytes": 19097,
+      "elapsedMs": 3.9
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "webm+vorbis -> ogg copy",
+      "status": "PASS",
+      "outputBytes": 7600,
+      "elapsedMs": 2.1
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "avi+pcm -> wav copy",
+      "status": "PASS",
+      "outputBytes": 192078,
+      "elapsedMs": 1.1
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "avi+mp3 -> mp3 copy",
+      "status": "PASS",
+      "outputBytes": 49606,
+      "elapsedMs": 2.4
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "flv+mp3 -> mp3",
+      "status": "PASS",
+      "outputBytes": 16553,
+      "elapsedMs": 1.4
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "ts+aac -> m4a with aac_adtstoasc",
+      "status": "PASS",
+      "outputBytes": 18843,
+      "elapsedMs": 4.3
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "m2ts+aac -> mp3",
+      "status": "PASS",
+      "outputBytes": 50157,
+      "elapsedMs": 15.4
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "mpg+mp2 -> wav",
+      "status": "PASS",
+      "outputBytes": 193614,
+      "elapsedMs": 4.4
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "vob+ac3 -> mp3",
+      "status": "PASS",
+      "outputBytes": 66093,
+      "elapsedMs": 30.1
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "ogv+vorbis -> ogg copy",
+      "status": "PASS",
+      "outputBytes": 7569,
+      "elapsedMs": 3
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "wmv+wmav2 -> wav",
+      "status": "PASS",
+      "outputBytes": 188494,
+      "elapsedMs": 3.8
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "asf+wmav2 -> wma copy",
+      "status": "PASS",
+      "outputBytes": 38944,
+      "elapsedMs": 2.7
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "m4v+aac -> m4a",
+      "status": "PASS",
+      "outputBytes": 18854,
+      "elapsedMs": 2.8
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "3gp+aac -> mp3",
+      "status": "PASS",
+      "outputBytes": 50298,
+      "elapsedMs": 10.8
+    },
+    {
+      "category": "Compatibility Matrix",
+      "name": "dv+pcm -> wav",
+      "status": "PASS",
+      "outputBytes": 185882,
+      "elapsedMs": 7
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "MP3 320 kbps CBR",
+      "status": "PASS",
+      "outputBytes": 121965,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "MP3 VBR V0",
+      "status": "PASS",
+      "outputBytes": 39645,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "WAV 16-bit PCM (Lossless MD5)",
+      "status": "PASS",
+      "outputBytes": 576078,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "FLAC Level 5 (Lossless MD5)",
+      "status": "PASS",
+      "outputBytes": 48916,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "AIFF 16-bit PCM (Lossless MD5)",
+      "status": "PASS",
+      "outputBytes": 576054,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "M4A AAC 256 kbps",
+      "status": "PASS",
+      "outputBytes": 92009,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "AAC ADTS 256 kbps",
+      "status": "PASS",
+      "outputBytes": 91628,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "OGG Vorbis q8",
+      "status": "PASS",
+      "outputBytes": 28319,
+      "meanDb": -24
+    },
+    {
+      "category": "Output Formats & Integrity",
+      "name": "OPUS 192 kbps",
+      "status": "PASS",
+      "outputBytes": 73206,
+      "meanDb": -24.1
+    },
+    {
+      "category": "Resolution Independence",
+      "name": "144p vs 360p vs 720p vs 1080p vs 4K produce identical PCM MD5",
+      "status": "PASS",
+      "pcmMd5": "0cda261044470ef23278df17c65a91406b9174309d9b3464a4cf441b1a38ea83",
+      "resolutionsTested": 5
+    },
+    {
+      "category": "Video Codecs",
+      "name": "H.264 video stream ignored cleanly",
+      "status": "PASS",
+      "bytes": 42388
+    },
+    {
+      "category": "Video Codecs",
+      "name": "H.265 / HEVC video stream ignored cleanly",
+      "status": "PASS",
+      "bytes": 43245
+    },
+    {
+      "category": "Video Codecs",
+      "name": "VP8 video stream ignored cleanly",
+      "status": "PASS",
+      "bytes": 42285
+    },
+    {
+      "category": "Video Codecs",
+      "name": "VP9 video stream ignored cleanly",
+      "status": "PASS",
+      "bytes": 42285
+    },
+    {
+      "category": "Video Codecs",
+      "name": "MPEG-4 video stream ignored cleanly",
+      "status": "PASS",
+      "bytes": 43279
+    },
+    {
+      "category": "Multi-Audio Track",
+      "name": "Extracts exact Track 2 (Hindi) and Track 3 (5.1 Surround) independently",
+      "status": "PASS",
+      "tracksVerified": 3
+    },
+    {
+      "category": "Sample Rates",
+      "name": "8000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 8000
+    },
+    {
+      "category": "Sample Rates",
+      "name": "11025 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 11025
+    },
+    {
+      "category": "Sample Rates",
+      "name": "16000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 16000
+    },
+    {
+      "category": "Sample Rates",
+      "name": "22050 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 22050
+    },
+    {
+      "category": "Sample Rates",
+      "name": "24000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 24000
+    },
+    {
+      "category": "Sample Rates",
+      "name": "32000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 32000
+    },
+    {
+      "category": "Sample Rates",
+      "name": "44100 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 44100
+    },
+    {
+      "category": "Sample Rates",
+      "name": "48000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 48000
+    },
+    {
+      "category": "Sample Rates",
+      "name": "88200 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 88200
+    },
+    {
+      "category": "Sample Rates",
+      "name": "96000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 96000
+    },
+    {
+      "category": "Sample Rates",
+      "name": "176400 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 176400
+    },
+    {
+      "category": "Sample Rates",
+      "name": "192000 Hz preserved in WAV",
+      "status": "PASS",
+      "sampleRate": 192000
+    },
+    {
+      "category": "Bit Depths",
+      "name": "8-bit PCM preserved in WAV",
+      "status": "PASS",
+      "codec": "pcm_u8"
+    },
+    {
+      "category": "Bit Depths",
+      "name": "16-bit PCM preserved in WAV",
+      "status": "PASS",
+      "codec": "pcm_s16le"
+    },
+    {
+      "category": "Bit Depths",
+      "name": "24-bit PCM preserved in WAV",
+      "status": "PASS",
+      "codec": "pcm_s24le"
+    },
+    {
+      "category": "Bit Depths",
+      "name": "32-bit Float PCM preserved in WAV",
+      "status": "PASS",
+      "codec": "pcm_f32le"
+    },
+    {
+      "category": "Channel Layouts",
+      "name": "Mono (1ch) preserved in FLAC",
+      "status": "PASS",
+      "channels": 1
+    },
+    {
+      "category": "Channel Layouts",
+      "name": "Stereo (2ch) preserved in FLAC",
+      "status": "PASS",
+      "channels": 2
+    },
+    {
+      "category": "Channel Layouts",
+      "name": "2.1 (3ch) preserved in FLAC",
+      "status": "PASS",
+      "channels": 3
+    },
+    {
+      "category": "Channel Layouts",
+      "name": "5.1 Surround (6ch) preserved in FLAC",
+      "status": "PASS",
+      "channels": 6
+    },
+    {
+      "category": "Channel Layouts",
+      "name": "7.1 Surround (8ch) preserved in FLAC",
+      "status": "PASS",
+      "channels": 8
+    },
+    {
+      "category": "Audio Signal Types",
+      "name": "Distinct L/R stereo channels remain isolated (no mono collapse)",
+      "status": "PASS",
+      "leftMeanDb": -21.1,
+      "rightMeanDb": -91
+    },
+    {
+      "category": "Unusual Files",
+      "name": "Missing extension + Unicode + spaces extracted cleanly",
+      "status": "PASS",
+      "bytes": 43245
+    },
+    {
+      "category": "Deliberate Failures",
+      "name": "No-audio MP4 has 0 audio streams cleanly detected",
+      "status": "PASS",
+      "probeStreams": 1,
+      "exitCode": 1
+    },
+    {
+      "category": "Deliberate Failures",
+      "name": "Corrupted / random binary fails safely without crash",
+      "status": "PASS",
+      "exitCode": 1
+    }
+  ]
+}
